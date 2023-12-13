@@ -11,16 +11,9 @@
 
 ## Windows OS 요구 사양
 
-하드웨어 요구 사양을 충족한다면, Windows OS 요구 사양도 확인해야 합니다.
+하드웨어 요구 사양을 충족한다면, Windows OS 요구 사양도 확인해야 합니다. Windows Sandbox를 사용하기 위해서는 Windows 10 Pro 또는 Windows 11 Pro 이상의 운영 체제가 필요합니다.
 
-Windows Sandbox를 사용하기 위해서는 Windows 10 Pro 또는 Windows 11 Pro 이상의 운영 체제가 필요합니다.
-
-현재 Windows 10 Home이나 Windows 11 Home을 사용하고 있을 경우, 반드시 Pro로 업그레이드해야 합니다. 업그레이드 과정에서 Pro 라이선스를 할인된 가격으로 Microsoft Store에서 구입하고, 즉시 업그레이드를 진행할 수 있습니다.
-
-<!-- To Do: 실제 Windows 10 Home에서 Windows 10 Pro로 제자리 업그레이드가 이루어지는지 확인해보기 (2023년 12월 현재 Windows 10 Pro의 일반 소매 판매는 중단되었기 때문에 확인이 필요한 부분.) -->
-
-- [Windows 10 Home에서 Windows 10 Pro로 업그레이드하기](https://support.microsoft.com/en-us/windows/upgrade-windows-home-to-windows-pro-ef34d520-e73f-3198-c525-d1a218cc2818#WindowsVersion=Windows_10)
-- [Windows 11 Home에서 Windows 11 Pro로 업그레이드하기](https://support.microsoft.com/en-us/windows/upgrade-windows-home-to-windows-pro-ef34d520-e73f-3198-c525-d1a218cc2818#WindowsVersion=Windows_11)
+지금 사용 중인 Windows OS의 버전을 확인하려면 [식탁보 설치 방법](Installation) 문서를 확인하세요.
 
 ### 왜 Windows Pro 버전에서만 Sandbox를 사용할 수 있나요?
 

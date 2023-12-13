@@ -1,6 +1,32 @@
+<!-- 기획 문서 시나리오 번호: 001, 002 -->
+
 # 식탁보 설치 방법
 
 이 문서는 식탁보를 사용하기 위하여 설치하는 자세한 방법을 설명합니다.
+
+## (필수) Windows Pro 버전을 사용 중인지 확인하고 업그레이드하기
+
+현재 Windows 10 Home이나 Windows 11 Home을 사용하고 있을 경우, 반드시 Pro로 업그레이드해야 합니다. 업그레이드 과정에서 Pro 라이선스를 할인된 가격으로 Microsoft Store에서 구입하고, 즉시 업그레이드를 진행할 수 있습니다.
+
+### Windows OS 버전 확인 방법
+
+현재 사용 중인 Windows OS가 Windows 10 이상이고, Pro 버전을 사용 중인지 확인하는 방법은 다음과 같습니다.
+
+1. '시작' 메뉴를 클릭하고, 설정 아이콘(톱니바퀴 모양)을 클릭합니다.
+1. '설정' 메뉴에서 '시스템'을 선택합니다.
+1. 왼쪽 메뉴에서 '정보'를 클릭합니다.
+1. 'Windows 사양' 섹션에 나타나는 Windows 버전 정보가 다음의 요건을 모두 만족하는지 확인합니다.
+   - Windows 10 또는 Windows 11이라고 표기되어야 합니다.
+   - Pro, Workstation, Enterprise, Education 또는 Pro Education 중 하나여야 합니다.
+
+### Windows Home에서 Windows Pro로 업그레이드하기
+
+<!-- To Do: 실제 Windows 10 Home에서 Windows 10 Pro로 제자리 업그레이드가 이루어지는지 확인해보기 (2023년 12월 현재 Windows 10 Pro의 일반 소매 판매는 중단되었기 때문에 확인이 필요한 부분.) -->
+
+만약 일치하는 버전이 아닌 경우, Pro로 업그레이드를 진행하거나 Windows 10 이상의 OS를 실행할 수 있는 새로운 PC를 구입해야 합니다.
+
+- [Windows 10 Home에서 Windows 10 Pro로 업그레이드하기](https://support.microsoft.com/en-us/windows/upgrade-windows-home-to-windows-pro-ef34d520-e73f-3198-c525-d1a218cc2818#WindowsVersion=Windows_10)
+- [Windows 11 Home에서 Windows 11 Pro로 업그레이드하기](https://support.microsoft.com/en-us/windows/upgrade-windows-home-to-windows-pro-ef34d520-e73f-3198-c525-d1a218cc2818#WindowsVersion=Windows_11)
 
 ## (필수) Windows Sandbox 설치하기
 
